@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <title>Markflash HTML 正例</title>
+  <style>
+    /* STYLE_ONLY_MARKER */
+    body { font-family: sans-serif; }
+  </style>
+</head>
+<body>
+  <nav aria-label="主导航">
+    <a href="/home">NAV_ONLY_MARKER</a>
+  </nav>
+  <main>
+    <h1>指南</h1>
+    <p>请从<a href="./next.html">下一步</a>开始阅读。</p>
+    <ul>
+      <li>准备
+        <ol>
+          <li>安装工具</li>
+          <li>运行转换</li>
+        </ol>
+      </li>
+    </ul>
+    <pre><code class="language-rust">fn main() {
+    let limit = 3;
+    if limit &lt; 5 {
+        println!("ok");
+    }
+}</code></pre>
+  </main>
+  <footer>FOOTER_ONLY_MARKER</footer>
+  <script>
+    window.__marker = "SCRIPT_ONLY_MARKER";
+  </script>
+</body>
+</html>

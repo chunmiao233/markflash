@@ -1,0 +1,14 @@
+# Preserve Office binary fixtures byte-for-byte.
+*.docx binary
+*.DOCX binary
+*.xlsx binary
+*.XLSX binary
+*.pptx binary
+*.PPTX binary
+
+# Preserve the original CRLF bytes of CSV fixtures.
+*.csv -text
+
+# Keep Markdown baselines and documentation LF-normalized.
+*.md text eol=lf
+.gitattributes text eol=lf
